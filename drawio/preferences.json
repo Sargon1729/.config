@@ -1,0 +1,149 @@
+{
+  "language": "",
+  "customFonts": [
+    {
+      "name": "Nunito",
+      "url": "https://fonts.googleapis.com/css?family=Nunito"
+    }
+  ],
+  "libraries": "general;basic;arrows2;flowchart;azure2;webicons;cisco",
+  "customLibraries": [
+    "L.scratchpad"
+  ],
+  "plugins": [],
+  "recentColors": [
+    "000000",
+    "light-dark(#FFFFFF,#FFFFFF)",
+    "light-dark(#FFCC99,#FFFFFF)"
+  ],
+  "recentShapes": [
+    {
+      "id": "webicons",
+      "shapes": [
+        [
+          "mxgraph.webicons.github",
+          "shape=mxgraph.webicons.github"
+        ]
+      ]
+    },
+    {
+      "id": "azure2",
+      "shapes": [
+        [
+          "image\nimg/lib/azure2/general/File.svg",
+          "image=img/lib/azure2/general/File.svg"
+        ]
+      ]
+    },
+    {
+      "id": "clipart",
+      "shapes": [
+        [
+          "image\nimg/lib/clip_art/networking/Wireless_Router_N_128x128.png",
+          "image=img/lib/clip_art/networking/Wireless_Router_N_128x128.png"
+        ]
+      ]
+    },
+    {
+      "id": "gmdl",
+      "shapes": [
+        [
+          "text",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "infographic",
+      "shapes": [
+        [
+          "text",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "bpmn2",
+      "shapes": [
+        [
+          "text",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "sap",
+      "shapes": [
+        [
+          "text",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "cumulus",
+      "shapes": [
+        [
+          "text",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "uml25",
+      "shapes": [
+        [
+          "text",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "mockups",
+      "shapes": [
+        [
+          "text",
+          ""
+        ]
+      ]
+    }
+  ],
+  "formatWidth": "240",
+  "sidebarWidth": null,
+  "collapsedSections": {},
+  "collapsedLibraries": {
+    "arrows2": true,
+    "mscaeIntune Service": true,
+    "mscaeManagement and Governance Service": true,
+    "ciscoSecurity": false,
+    "cisco19Security Clouds Connectors": false,
+    "cisco19DNA SD Access": false
+  },
+  "pageFormat": {
+    "x": 0,
+    "y": 0,
+    "width": 827,
+    "height": 1169
+  },
+  "search": true,
+  "gridColor": "#e6e6e6",
+  "darkGridColor": "#424242",
+  "darkMode": false,
+  "autosave": true,
+  "resizeImages": null,
+  "openCounter": 17,
+  "version": 18,
+  "unit": 1,
+  "isRulerOn": false,
+  "windowStates": {},
+  "currentEdgeStyle": null,
+  "ui": "fusion",
+  "modernNotice": {
+    "previous": "",
+    "shown": 3,
+    "since": 1797194090275,
+    "closed": false,
+    "kind": "new"
+  },
+  "simpleRail": false
+}
